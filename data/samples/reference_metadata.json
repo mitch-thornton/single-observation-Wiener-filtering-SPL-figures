@@ -1,0 +1,12 @@
+{
+  "purpose": "Cross-language consistency test set",
+  "M": 16,
+  "rho": 0.9,
+  "snr_db": 10.0,
+  "n_trials": 100,
+  "seed": 20261427,
+  "oracle_floor": 0.05662016152990619,
+  "signal_power": 1.0,
+  "sigma_n_squared": 0.1,
+  "explanation": "reference_samples.csv contains n_trials rows of i.i.d. standard-normal samples z (each of dimension M). reference_results.csv contains the AD-cyclic Wiener MSE that the Python implementation produces for each trial after applying the Cholesky factor of R_signal to z. The C implementation should reproduce these MSE values to within ~1e-10 relative tolerance."
+}

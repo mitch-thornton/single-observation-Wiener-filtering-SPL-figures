@@ -1,0 +1,29 @@
+{
+  "figure": 2,
+  "title": "Excess Wiener MSE at L=1 versus SNR (three estimators)",
+  "M": 16,
+  "rho": 0.9,
+  "snr_db_grid": [
+    -5,
+    -2,
+    0,
+    2,
+    5,
+    8,
+    10,
+    12,
+    15,
+    18,
+    20
+  ],
+  "n_trials": 1000,
+  "seed": 20260428,
+  "beta_grid_size": 21,
+  "columns": {
+    "snr_db": "Signal-to-noise ratio in dB",
+    "excess_mse_diag_loading": "Excess Wiener MSE for diagonal loading (oracle lambda)",
+    "excess_mse_ad": "Excess Wiener MSE for AD-cyclic group-averaged covariance",
+    "excess_mse_combined": "Excess Wiener MSE for the combined estimator (1 - beta) R_DL + beta R_AD with oracle beta per SNR",
+    "beta_star": "Oracle beta value at this SNR (in [0, 1]; 0 = pure diagonal loading, 1 = pure AD-cyclic)"
+  }
+}

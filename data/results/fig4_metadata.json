@@ -1,0 +1,36 @@
+{
+  "figure": 4,
+  "title": "Robustness to colored and non-Gaussian noise",
+  "M": 16,
+  "rho_signal": 0.9,
+  "snr_db_grid": [
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "noise_types": [
+    "white",
+    "ar1_rho0.6",
+    "pink",
+    "narrowband_interferer",
+    "heavy_tailed_95_5"
+  ],
+  "narrowband_interferer_params": {
+    "freq_bin": 2,
+    "frac_interferer": 0.7
+  },
+  "heavy_tailed_params": {
+    "p_burst": 0.05,
+    "ratio_burst": 25.0
+  },
+  "n_trials": 1000,
+  "seed": 20260430,
+  "columns": {
+    "noise_type": "Noise covariance / distribution type",
+    "snr_db": "Signal-to-noise ratio in dB",
+    "excess_mse_ad": "Excess Wiener MSE for AD-cyclic at L=1"
+  }
+}

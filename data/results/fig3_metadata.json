@@ -1,0 +1,32 @@
+{
+  "figure": 3,
+  "title": "Robustness across signal regimes",
+  "M": 16,
+  "rho_list": [
+    0.5,
+    0.7,
+    0.9,
+    0.95
+  ],
+  "snr_db_grid": [
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "mixed_signal": {
+    "rho": 0.7,
+    "freq_bin": 3,
+    "weight_tone": 0.4
+  },
+  "n_trials": 1000,
+  "seed": 20260429,
+  "columns": {
+    "regime": "Signal regime label",
+    "rho": "Correlation parameter (signal AR(1) component)",
+    "snr_db": "Signal-to-noise ratio in dB",
+    "excess_mse_ad": "Excess Wiener MSE for AD-cyclic at L=1"
+  }
+}

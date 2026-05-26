@@ -1,0 +1,28 @@
+{
+  "figure": 1,
+  "title": "Excess Wiener MSE versus number of snapshots L",
+  "M": 16,
+  "rho": 0.9,
+  "snr_db": 10.0,
+  "L_grid": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "n_trials": 1000,
+  "seed": 20260427,
+  "oracle_floor": 0.05662016152990619,
+  "signal_power": 1.0,
+  "sigma_n_squared": 0.1,
+  "columns": {
+    "L": "Number of snapshots",
+    "excess_mse_sample": "Excess Wiener MSE for sample covariance",
+    "excess_mse_ad": "Excess Wiener MSE for AD-cyclic from L=1 (one snapshot)",
+    "excess_mse_ad_temporal": "Excess Wiener MSE for AD-cyclic averaged over L snapshots"
+  }
+}
